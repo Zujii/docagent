@@ -29,7 +29,8 @@ XGBoost beats persistence in **all six** test years (2020–2025). Relative RMSE
 **Excluding the COVID year (2020)**  
 Improvement remains **30.0 %**. The result is not driven by the anomalous pandemic year.
 
-![RMSE by year](../attachments/fig_rmse_by_year.png)
+<img width="1350" height="675" alt="fig_rmse_by_year" src="https://github.com/user-attachments/assets/dff109ea-aac7-4904-95df-1d4a1178a0a3" />
+
 
 ---
 
