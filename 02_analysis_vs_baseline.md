@@ -1,9 +1,5 @@
 # Analysis versus the Persistence Baseline
 
-**Baseline definition:** next month’s median daily AQI is simply this month’s value (persistence).
-
----
-
 ## Overall Improvement
 
 | Metric | Persistence | XGBoost | Absolute change | Relative change |
