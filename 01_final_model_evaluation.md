@@ -44,7 +44,8 @@ Test years include the COVID year 2020; results are also reported with 2020 excl
 | Seasonal naïve | 4.91 | 6.53 | 0.28 | 65.3 % | 78.3 % |
 | Persistence (baseline) | 6.03 | 7.68 | 0.01 | 51.9 % | 72.5 % |
 
-![Headline metrics](../attachments/fig_headline_metrics.png)
+<img width="2400" height="630" alt="fig_headline_metrics" src="https://github.com/user-attachments/assets/84adc8d0-6177-45e8-9f31-cc4c068403d2" />
+
 
 *Lower is better for RMSE / MAE; higher is better for R².*
 
@@ -80,7 +81,8 @@ The 12-lag variant can be described as a *promising extension*.
 
 ## RMSE by Test Year
 
-![RMSE by year](../attachments/fig_rmse_by_year.png)
+<img width="1350" height="675" alt="fig_rmse_by_year" src="https://github.com/user-attachments/assets/d3a69649-11a9-42cb-82f7-9f5cb99b02fe" />
+
 
 All models improve over persistence in every year. The relative ranking of the top models is stable across the COVID year and the post-COVID period.
 
