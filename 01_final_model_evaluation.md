@@ -1,9 +1,5 @@
 # Final Model Evaluation
 
-**Task:** Predict next month’s median daily AQI for each NYC borough, using only information available at the end of the current month.
-
----
-
 ## Protocol
 
 | Setting | Detail |
